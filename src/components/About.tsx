@@ -27,6 +27,7 @@ import {
   Activity,
   Triangle,
   MousePointerClick,
+  Rocket,
 } from "lucide-react";
 
 interface Skill {
@@ -42,16 +43,16 @@ const glSkills: Skill[] = [
 
   { name: "React", icon: <Atom className="w-5 h-5 text-blue-200" />, level: 10 },
   { name: "Nest", icon: <Server className="w-5 h-5" />, level: 8 },
-  { name: "Express", icon: <FileCode className="w-5 h-5 text-blue-500" />, level: 10 },
-  { name: "Next", icon: <Triangle className="w-5 h-5" />, level: 8 },
-  { name: "React Native", icon: <Smartphone className="w-5 h-5 text-indigo-500" />, level: 7 },
-  { name: "Spring Boot", icon: <FileCode className="w-5 h-5" />, level: 8 },
+  { name: "Node", icon: <FileCode className="w-5 h-5 text-blue-500" />, level: 10 },
   { name: "FastAPI", icon: <Terminal className="w-5 h-5 text-orange-500" />, level: 9 },
+  { name: "SQLAlchemy", icon: <Triangle className="w-5 h-5" />, level: 8 },
+  { name: "Terraform", icon: <Rocket className="w-5 h-5 text-indigo-500" />, level: 7 },
+  { name: "Spring Boot", icon: <FileCode className="w-5 h-5" />, level: 8 },
   { name: "Tailwind", icon: <Braces className="h-5 w-5 text-red-500" />, level: 9 },
   { name: "SQL", icon: <Database className="w-5 h-5" />, level: 10 },
   { name: "Docker", icon: <Box className="w-5 h-5 text-blue-400" />, level: 9 },
   { name: "Git", icon: <Workflow className="w-5 h-5 text-green-500" />, level: 10 },
-  { name: "Hostinger", icon: <Cloud className="w-5 h-5 text-gray-500" />, level: 9 },
+  { name: "AWS/Hostinger", icon: <Cloud className="w-5 h-5 text-gray-500" />, level: 9 },
 ];
 
 const asrSkills: Skill[] = [
