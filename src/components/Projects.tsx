@@ -148,7 +148,7 @@ const projects = [
     tech: ["React", "Tailwind CSS"],
     github: "#",
     demo: "#",
-    image: "/portfocap1.png",
+    image: "/portfolio.png",
   },
   {
     title: "Symposium",
