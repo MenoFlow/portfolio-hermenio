@@ -55,12 +55,12 @@ export const translations: Translation = {
     en: "Web Developer",
   },
   itStudent: {
-    fr: "Développeur",
-    en: "Fullstack",
+    fr: "Développeur FullStack",
+    en: "Fullstack Developer",
   },
   asrAndGl: {
-    fr: "fullstack",
-    en: "developer",
+    fr: " et DevOps",
+    en: "and DevOps",
   },
   creativePassionate: {
     fr: "Créatif & Passionné",
@@ -68,7 +68,7 @@ export const translations: Translation = {
   },
   heroDescription: {
     fr: "Je code donc je suis. Du bout de mes doigts, mon avenir nait.",
-    en: "Je code donc je suis. Du bout de mes doigts, mon avenir nait.",
+    en: "I code, therefore I am. From my fingertips, my future is born.",
   },
   learnMore: {
     fr: "En savoir plus",
